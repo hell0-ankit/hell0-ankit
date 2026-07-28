@@ -15,7 +15,6 @@ Backend Developer with **1+ years of experience** developing web applications us
 - 🔐 Experienced with **JWT Authentication & Role-Based Access Control**
 - 🎨 Frontend styling with **HTML5, CSS3 & Tailwind CSS**
 - 🐳 Learning and working with **Docker**
-- 🌱 Currently exploring **AWS, CI/CD and System Design**
 - 📍 Noida, Uttar Pradesh, India — Open to Relocation
 - 📫 Reach me on [LinkedIn](https://linkedin.com/in/ankit-singh-9a0117232)
 
@@ -114,12 +113,6 @@ Govt. Polytechnic, Ganai Gangoli — Uttarakhand Board of Technical Education, R
 ---
 
 ## 📊 GitHub Stats
-
-<p align="center">
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Hell0Ankit&show_icons=true&theme=tokyonight&cache_seconds=1800"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hell0Ankit&layout=compact&theme=tokyonight&cache_seconds=1800"/>
-</p>
-
 <p align="center">
 <img src="https://streak-stats.demolab.com?user=Hell0Ankit&theme=tokyonight"/>
 </p>
@@ -130,7 +123,6 @@ Govt. Polytechnic, Ganai Gangoli — Uttarakhand Board of Technical Education, R
 
 - 💼 LinkedIn: https://linkedin.com/in/ankit-singh-9a0117232
 - 💻 GitHub: https://github.com/Hell0Ankit
-- 🌍 Portfolio: https://helloankit.pythonanywhere.com
 - 🧩 LeetCode: https://leetcode.com/u/Hell0Ankit/
 
 ---
