@@ -16,7 +16,7 @@ Backend Developer with **1+ years of experience** developing web applications us
 - 🎨 Frontend styling with **HTML5, CSS3 & Tailwind CSS**
 - 🐳 Learning and working with **Docker**
 - 📍 Noida, Uttar Pradesh, India — Open to Relocation
-- 📫 Reach me on [LinkedIn](https://linkedin.com/in/ankit-singh-9a0117232)
+- 📫 Reach me on [LinkedIn](https://www.linkedin.com/in/hell0-ankit/)
 
 ---
 
@@ -114,16 +114,16 @@ Govt. Polytechnic, Ganai Gangoli — Uttarakhand Board of Technical Education, R
 
 ## 📊 GitHub Stats
 <p align="center">
-<img src="https://streak-stats.demolab.com?user=Hell0Ankit&theme=tokyonight"/>
+<img src="https://streak-stats.demolab.com?user=hell0-ankit/&theme=tokyonight"/>
 </p>
 
 ---
 
 ## 🌐 Connect with Me
 
-- 💼 LinkedIn: https://linkedin.com/in/ankit-singh-9a0117232
-- 💻 GitHub: https://github.com/Hell0Ankit
-- 🧩 LeetCode: https://leetcode.com/u/Hell0Ankit/
+- 💼 LinkedIn: https://www.linkedin.com/in/hell0-ankit/
+- 💻 GitHub: https://github.com/hell0-ankit/
+- 🧩 LeetCode: https://leetcode.com/u/hell0-ankit/
 
 ---
 
