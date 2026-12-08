@@ -1,7 +1,7 @@
 <!-- Banner -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:70a5fd&height=200&section=header&text=Ankit%20Singh&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Python%20Backend%20Developer&descSize=20&descAlignY=58" alt="Ankit Singh banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:70a5fd&height=200&section=header&text=Ankit%20Singh&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Python%20Backend%20Engineer&descSize=20&descAlignY=58" alt="Ankit Singh banner" />
 
 <!-- Typing animation -->
 <a href="https://github.com/hell0-ankit">
@@ -23,30 +23,35 @@
 ```python
 class Developer:
     name = "Ankit Singh"
-    role = "Python Backend Developer"
+    role = "Python Backend Engineer"
     company = "Johnnette Technologies Pvt. Ltd."
     experience = "1+ years"
-    location = "Noida, India 🇮🇳 (open to relocation)"
+    location = "Noida, India 🇮🇳 (Open to relocation)"
 
     expertise = [
-        "REST APIs with Django REST Framework & FastAPI",
+        "Python, Django & Django REST Framework",
+        "FastAPI & REST API Development",
         "JWT Authentication & Role-Based Access Control",
-        "PostgreSQL & Django ORM optimisation",
-        "Team collaboration with Git & GitHub",
+        "PostgreSQL, SQL & Django ORM",
+        "API Validation with Pydantic",
+        "Git & GitHub Collaboration",
     ]
 
-    currently_learning = ["Docker & CI/CD", "System Design"]
-    open_to = ["Backend roles", "Collaborations", "Open source"]
+    currently_learning = [
+        "Advanced Python & OOP",
+        "Async Programming & Concurrency",
+        "Database Design & Query Optimisation",
+        "Backend System Design & Scalability",
+        "Unit Testing & API Testing",
+        "Caching with Redis",
+    ]
+
+    open_to = [
+        "Python Backend Developer Roles",
+        "Backend Collaborations",
+        "Open Source Contributions",
+    ]
 ```
-
----
-
-## ⚡ At a Glance
-
-| 🧱 | 🔐 | 🗄️ | 👥 |
-|:---:|:---:|:---:|:---:|
-| **1+ yrs** | **JWT + RBAC** | **PostgreSQL** | **2 team projects** |
-| Backend experience | Branch-scoped access control | ORM & query optimisation | HRM + Inventory systems |
 
 ---
 
@@ -59,82 +64,59 @@ class Developer:
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
 
-### 🗄️ Database
+### 🗄️ Database & Tools
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Swagger](https://img.shields.io/badge/Swagger-8A63D2?style=for-the-badge&logo=swagger&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 ### 🌐 Frontend
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 
-### ☁️ Tools & DevOps
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-
 ---
 
 ## 💼 Experience
 
-### 🔹 Junior Full Stack Developer (Python/Django)
+### 🔹 Backend Developer (Python/Django)
 **Johnnette Technologies Pvt. Ltd.** · Noida · *Feb 2026 – Present*
+- Developed and maintained RESTful APIs using Python, Django and Django REST Framework for web applications.
+- Implemented JWT-based authentication and role-based access control to secure API endpoints.
+- Designed database models, serializers and validations using Django ORM and PostgreSQL.
+- Tested and debugged APIs using Postman; used Git and GitHub for version control and team collaboration.
 
-- Built backend features using Django and DRF with JWT authentication
-- Fixed role-based access issues by restricting HR users to their assigned branch during employee creation
-- Optimised PostgreSQL queries and Django ORM usage for better performance and data integrity
-
-### 🔹 Junior UI Designer & WordPress Developer
-**Mate Biz Pvt. Ltd.** · Delhi · *Mar 2025 – Feb 2026*
-
-- Customised WordPress/WooCommerce backends and plugin configurations for client sites
-- Managed performance, maintenance and server-side plugin behaviour
+### 🔹 Web Developer
+**Mate Biz Pvt. Ltd.** · Delhi · *Mar 2025 – Jan 2026*
+- Worked on UI components using HTML, CSS, and Tailwind CSS.
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🏢 Human Resource Management System (HRM)
-*Team project: HR operations backend*
-
-> Company → Branch → Department → Designation → Employee, with branch-scoped access control.
+### FinTech Market Analytics Platform — Personal Project (In Progress)
 
 **What I worked on:**
-- 👥 Employee records, attendance tracking, leave management and payroll modules
-- 🔌 REST APIs (DRF) exposing core HR features to the frontend
-- 🔐 Role-based permissions and admin dashboard logic
+- Developed REST APIs using Django REST Framework for user authentication, management, and stock watchlists.
+- Built FastAPI endpoints to provide stock market data with Pydantic validation.
+- Implemented JWT authentication for secure access across Django and FastAPI services.
+- Integrated Celery and Redis for background data fetching and historical data storage in PostgreSQL.
+- Implemented Redis caching to improve API response time and reduce database queries.
 
-**Stack:** `Python` `Django` `DRF` `PostgreSQL` `Git/GitHub`
+**Stack:** `Python` `Django` `DRF` `PostgreSQL` `FastAPI` `Redis` `Celery`
 
-### 📦 Inventory Management Software
-*Team project: drone spare-parts inventory*
-
-> Stock movement, suppliers and product records in one secure backend.
+### Human Resource Management System (HRM) — Team Project
 
 **What I worked on:**
-- 📊 Inventory, stock movement, supplier and product management features
-- 🔌 Secure REST APIs for inventory and training operations
-- 🤝 Team workflow with Git and GitHub
+- Worked on the Employee Management module, implementing REST APIs for employee creation, listing, retrieval, and updates.
+- Worked on project statistics APIs to return aggregated counts, including total, pending, verified, and rejected documents.
+- Used PostgreSQL for database operations and Git/GitHub for version control and team collaboration.
 
 **Stack:** `Python` `Django` `DRF` `PostgreSQL` `Git/GitHub`
-
-<!-- Optional: add your personal project here and edit the text to match your repo -->
-### 📚 AuthorConnect
-*Portal project: Django/DRF backend with React frontend*
-
-> Replace this line with a one-sentence pitch for the project.
-
-**Stack:** `Django` `DRF` `Channels` `Redis` `React` `Vite`
-
----
-
-## 🎯 Current Focus
-
-- 🔸 Django REST Framework (advanced patterns)
-- 🔸 Docker & CI/CD
-- 🔸 PostgreSQL & query optimisation
-- 🔸 System design
 
 ---
 
