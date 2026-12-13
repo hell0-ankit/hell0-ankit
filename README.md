@@ -5,7 +5,7 @@
 
 <!-- Typing animation -->
 <a href="https://github.com/hell0-ankit">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=700&lines=Python+%7C+Django+%7C+DRF+%7C+FastAPI;Secure+REST+APIs+%26+JWT+Authentication;Role-Based+Access+Control+%7C+PostgreSQL;Open+to+Backend+Developer+Roles" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=700&lines=Django+%7C+DRF+%7C+FastAPI+%7C+PostgreSQL;Secure+REST+APIs+%26+JWT+Authentication;Role-Based+Access+Control+%7C+Docker;Open+to+Backend+Developer+Roles" alt="Typing animation" />
 </a>
 
 <br/>
@@ -20,37 +20,23 @@
 
 ## 🧑‍💻 About Me
 
+Python Backend Engineer with 1+ years of development experience, focused on Django, DRF and FastAPI. Skilled in REST API development, JWT authentication, PostgreSQL and Docker, with hands-on experience in monolithic architecture.
+
 ```python
 class Developer:
     name = "Ankit Singh"
     role = "Python Backend Engineer"
     company = "Johnnette Technologies Pvt. Ltd."
-    experience = "1+ years"
     location = "Noida, India 🇮🇳 (Open to relocation)"
 
-    expertise = [
-        "Python, Django & Django REST Framework",
-        "FastAPI & REST API Development",
-        "JWT Authentication & Role-Based Access Control",
-        "PostgreSQL, SQL & Django ORM",
-        "API Validation with Pydantic",
-        "Git & GitHub Collaboration",
-    ]
-
     currently_learning = [
-        "Advanced Python & OOP",
         "Async Programming & Concurrency",
         "Database Design & Query Optimisation",
         "Backend System Design & Scalability",
         "Unit Testing & API Testing",
-        "Caching with Redis",
     ]
 
-    open_to = [
-        "Python Backend Developer Roles",
-        "Backend Collaborations",
-        "Open Source Contributions",
-    ]
+    open_to = ["Python Backend Developer Roles", "Open Source Contributions"]
 ```
 
 ---
@@ -62,19 +48,21 @@ class Developer:
 ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
 ![DRF](https://img.shields.io/badge/DRF-A30000?style=for-the-badge&logo=django&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white)
+![Celery](https://img.shields.io/badge/Celery-37814A?style=for-the-badge&logo=celery&logoColor=white)
 ![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
 
 ### 🗄️ Database & Tools
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Swagger](https://img.shields.io/badge/Swagger-8A63D2?style=for-the-badge&logo=swagger&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
-### 🌐 Frontend
+### 🌐 Front-end Basics
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
@@ -85,36 +73,33 @@ class Developer:
 
 ### 🔹 Backend Developer (Python/Django)
 **Johnnette Technologies Pvt. Ltd.** · Noida · *Feb 2026 – Present*
-- Developed and maintained RESTful APIs using Python, Django and Django REST Framework for web applications.
-- Implemented JWT-based authentication and role-based access control to secure API endpoints.
-- Designed database models, serializers and validations using Django ORM and PostgreSQL.
-- Tested and debugged APIs using Postman; used Git and GitHub for version control and team collaboration.
+- Built REST APIs for a monolithic web application using Python, Django and DRF.
+- Added JWT authentication and role-based access control.
+- Created database models and serializers using Django ORM and PostgreSQL.
+- Used Docker to containerize the application.
+- Tested APIs with Postman and Swagger, and used Git for version control.
 
 ### 🔹 Web Developer
 **Mate Biz Pvt. Ltd.** · Delhi · *Mar 2025 – Jan 2026*
-- Worked on UI components using HTML, CSS, and Tailwind CSS.
+- Built UI components using HTML, CSS and Tailwind CSS.
 
 ---
 
 ## 🚀 Featured Projects
 
-### FinTech Market Analytics Platform — Personal Project (In Progress)
+### Stock Market Data Platform — Personal Project
+- Built REST APIs with DRF for user authentication, user management and stock watchlists.
+- Developed FastAPI endpoints to retrieve live stock data from third-party APIs, with Pydantic validation.
+- Implemented JWT authentication across Django and FastAPI services.
+- Integrated Celery and Redis for background data fetching, with historical data storage in PostgreSQL.
+- Added Redis caching to reduce repeated API calls and improve response time.
 
-**What I worked on:**
-- Developed REST APIs using Django REST Framework for user authentication, management, and stock watchlists.
-- Built FastAPI endpoints to provide stock market data with Pydantic validation.
-- Implemented JWT authentication for secure access across Django and FastAPI services.
-- Integrated Celery and Redis for background data fetching and historical data storage in PostgreSQL.
-- Implemented Redis caching to improve API response time and reduce database queries.
-
-**Stack:** `Python` `Django` `DRF` `PostgreSQL` `FastAPI` `Redis` `Celery`
+**Stack:** `Python` `Django` `DRF` `FastAPI` `PostgreSQL` `Redis` `Celery` `Docker`
 
 ### Human Resource Management System (HRM) — Team Project
-
-**What I worked on:**
-- Worked on the Employee Management module, implementing REST APIs for employee creation, listing, retrieval, and updates.
-- Worked on project statistics APIs to return aggregated counts, including total, pending, verified, and rejected documents.
-- Used PostgreSQL for database operations and Git/GitHub for version control and team collaboration.
+- Developed DRF APIs to create, view and update employee records in the Employee Management module.
+- Built statistics APIs for total, pending, verified and rejected document counts.
+- Managed data in PostgreSQL and collaborated with the team using Git and GitHub.
 
 **Stack:** `Python` `Django` `DRF` `PostgreSQL` `Git/GitHub`
 
@@ -122,7 +107,7 @@ class Developer:
 
 ## 🎓 Education & Certifications
 
-| | |
+| Course | Institute |
 |---|---|
 | 🎓 **MCA (Pursuing)** | Graphic Era (Deemed to be University), Dehradun |
 | 🎓 **BA** | Uttarakhand Open University, Haldwani · 2021 – 2024 |
@@ -142,22 +127,9 @@ class Developer:
   <img src="https://streak-stats.demolab.com?user=hell0-ankit&theme=tokyonight&hide_border=true&background=0d1117&ring=70a5fd&fire=ff7b72&currStreakLabel=70a5fd&sideLabels=a9b1d6&dates=a9b1d6" alt="GitHub streak" />
 </p>
 
-### 🏆 Trophy Case
-<p align="center">
-  <img src="https://github-trophies.vercel.app/?username=hell0-ankit&theme=onedark&no-frame=true&row=1&column=7" alt="Trophies" />
-</p>
-
 ### 🐍 Contribution Snake
 <p align="center">
   <img src="https://raw.githubusercontent.com/hell0-ankit/hell0-ankit/output/snake.svg" alt="Contribution snake" />
-</p>
-
----
-
-## 💬 Dev Quote of the Day
-
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="Dev quote" />
 </p>
 
 ---
